@@ -1,0 +1,20 @@
+[
+    { "latex": "4 \\cdot x + 1 \\le 2", "interval": "(-∞;1/4]", "inequality": "x≤1/4" },
+    { "latex": "-3 \\cdot x - 4 > 1", "interval": "(-∞;-5/3)", "inequality": "x<-5/3" },
+    { "latex": "3 \\cdot (x - 2) < x + 1", "interval": "(-∞;7/2)", "inequality": "x<7/2" },
+    { "latex": "5 \\cdot x - \\frac{1}{2} \\ge 3 \\cdot x + \\frac{3}{2}", "interval": "[1;∞)", "inequality": "x≥1" },
+    { "latex": "-2 \\cdot x \\le \\sqrt[5]{\\left(\\frac{1}{32}\\right)^{-1}}", "interval": "[-1;∞)", "inequality": "x≥-1" },
+    { "latex": "-3 \\cdot (x + 1) \\ge -x - 6", "interval": "(-∞;3/2]", "inequality": "x≤3/2" },
+    { "latex": "\\frac{2}{5} \\ge \\frac{3}{4} \\cdot x", "interval": "(-∞;8/15]", "inequality": "x≤8/15" },
+    { "latex": "-3 \\cdot x + 1 \\ge 0,\\widehat{5}", "interval": "(-∞;4/27]", "inequality": "x≤4/27" },
+    { "latex": "-\\frac{2}{5} > 6 \\cdot x - 2", "interval": "(-∞;4/15)", "inequality": "x<4/15" },
+    { "latex": "-\\frac{3}{4} \\le -\\frac{2}{5} \\cdot x - 3", "interval": "(-∞;-45/8]", "inequality": "x≤-45/8" },
+    { "latex": "3 \\cdot x + \\frac{1}{2} \\le x - \\frac{3}{4}", "interval": "(-∞;-5/8]", "inequality": "x≤-5/8" },
+    { "latex": "-4 \\cdot x + \\frac{1}{3} > 1,\\widehat{2}", "interval": "(-∞;-2/9)", "inequality": "x<-2/9" },
+    { "latex": "\\frac{-2 \\cdot x - 3}{3} \\le \\frac{-0,\\widehat{7}}{\\frac{5}{3}}", "interval": "[-4/5;∞)", "inequality": "x≥-4/5" },
+    { "latex": "2 \\cdot (x - 1) + 3 > 5", "interval": "(2;∞)", "inequality": "x>2" },
+    { "latex": "\\frac{x}{2} - 1 \\le \\frac{x}{3} + 1", "interval": "(-∞;12]", "inequality": "x≤12" },
+    { "latex": "-5 \\cdot x + 2 < -3 \\cdot x - 8", "interval": "(5;∞)", "inequality": "x>5" },
+    { "latex": "2 \\cdot x - 0,\\widehat{3} \\ge x + \\frac{2}{3}", "interval": "[1;∞)", "inequality": "x≥1" },
+    { "latex": "\\sqrt{0,25} \\cdot x - 1 < 2 \\cdot x + 2", "interval": "(-2;∞)", "inequality": "x>-2" }
+]
